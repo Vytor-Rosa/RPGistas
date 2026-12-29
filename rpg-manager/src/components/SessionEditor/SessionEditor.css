@@ -1,0 +1,86 @@
+
+.session-editor {
+  background: #100506;
+  border: 1px solid #681321;
+  color: #f5eeee;
+  width: 100%;
+}
+
+.editor-toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 12px;
+  border-bottom: 1px solid #681321;
+  background: #20090d;
+}
+
+.editor-toolbar button {
+  background: transparent;
+  color: #f5eeee;
+  border: 1px solid transparent;
+  padding: 7px 10px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.editor-toolbar button:hover,
+.editor-toolbar button.active {
+  background: #681321;
+  border-color: #e51b35;
+}
+
+.toolbar-divider {
+  width: 1px;
+  height: 22px;
+  background: #681321;
+  margin: 0 5px;
+}
+
+.color-picker {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #f5eeee;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.color-picker input {
+  width: 25px;
+  height: 25px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.session-editor .tiptap {
+  min-height: 450px;
+  padding: 25px;
+  outline: none;
+  line-height: 1.7;
+}
+
+.session-editor .tiptap h1 {
+  font-size: 30px;
+}
+
+.session-editor .tiptap h2 {
+  font-size: 24px;
+}
+
+.session-editor .tiptap p {
+  margin: 12px 0;
+}
+
+.session-editor .tiptap ul,
+.session-editor .tiptap ol {
+  padding-left: 25px;
+}
+
+.session-editor .tiptap:focus {
+  outline: none;
+}

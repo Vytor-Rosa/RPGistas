@@ -1,5 +1,6 @@
 
 import { Link, useParams } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 import "./Campaign.css";
 
 const campaigns = [
@@ -35,6 +36,7 @@ const campaigns = [
 ];
 
 function Campaign() {
+  const navigate:any = useNavigate();
   const { id } = useParams();
 
   const campaign = campaigns.find(
@@ -102,7 +104,7 @@ function Campaign() {
             <span className="section-label">REGISTROS</span>
             <h2>Diário de campanha</h2>
           </div>
-          <button className="campaign-action">
+          <button onClick={() => navigate("/texteditor")} className="campaign-action">
             + NOVA SESSÃO
           </button>
         </div>
