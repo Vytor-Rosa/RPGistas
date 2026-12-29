@@ -1,0 +1,153 @@
+
+.campaigns-page {
+  padding: 40px;
+  min-height: 100vh;
+  color: #f5eeee;
+}
+
+.campaigns-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.section-label {
+  color: #e51b35;
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+
+.campaigns-header h1 {
+  font-size: 38px;
+  margin: 10px 0;
+}
+
+.campaigns-header p {
+  color: #a88c8c;
+}
+
+.create-campaign {
+  background: #681321;
+  color: #fff;
+  border: 1px solid #e51b35;
+  padding: 14px 22px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: 0.2s;
+}
+
+.create-campaign:hover {
+  background: #e51b35;
+}
+
+.campaigns-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.campaign-card {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.campaign-card article {
+  position: relative;
+  height: 360px;
+  overflow: hidden;
+  background: #20090d;
+  border: 1px solid #681321;
+  transition: 0.3s;
+}
+
+.campaign-card:hover article {
+  border-color: #e51b35;
+  transform: translateY(-5px);
+}
+
+.campaign-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.65;
+}
+
+.campaign-overlay {
+  position: absolute;
+  inset: 0;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background: linear-gradient(
+    transparent 5%,
+    rgba(16, 5, 6, 0.85) 65%,
+    #100506 100%
+  );
+}
+
+.campaign-system {
+  color: #e51b35;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.campaign-overlay h2 {
+  font-size: 24px;
+  margin: 8px 0;
+}
+
+.campaign-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  color: #a88c8c;
+  font-size: 12px;
+}
+
+.campaign-status {
+  margin-top: 14px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.campaign-status.active {
+  color: #75c98b;
+}
+
+.campaign-status.paused {
+  color: #d6aa62;
+}
+
+.campaign-access {
+  margin-top: 18px;
+  font-size: 11px;
+  letter-spacing: 1px;
+  color: #f5eeee;
+}
+
+@media (max-width: 900px) {
+  .campaigns-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .campaigns-page {
+    padding: 24px 16px;
+  }
+
+  .campaigns-header {
+    align-items: flex-start;
+    gap: 20px;
+    flex-direction: column;
+  }
+
+  .campaigns-grid {
+    grid-template-columns: 1fr;
+  }
+}
