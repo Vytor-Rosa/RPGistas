@@ -1,0 +1,154 @@
+
+.register-page {
+  display: flex;
+  min-height: 85vh;
+  max-width: 1200px;
+  margin: 40px auto;
+  background: #100506;
+  border: 1px solid #681321;
+}
+
+.login-back {
+  position: absolute;
+  top: 30px;
+  left: 5%;
+  color: #a88c8c;
+  font-size: 10px;
+  letter-spacing: 1px;
+  transition: .2s;
+}
+
+.login-back:hover {
+  color: #e51b35;
+}
+
+.register-image {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: #20090d;
+}
+
+.register-image img {
+  width: 85%;
+  max-height: 650px;
+  object-fit: contain;
+}
+
+.register-container {
+  flex: 1;
+  padding: 45px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.register-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.register-header h1 {
+  color: #e51b35;
+}
+
+.register-header p {
+  color: #a88c8c;
+}
+
+.register-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.register-container h2 {
+  color: #e51b35;
+  font-size: 18px;
+  margin: 12px 0 0;
+}
+
+.register-container label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #a88c8c;
+}
+
+.register-container input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  background: #100506;
+  border: 1px solid #681321;
+  color: #f5eeee;
+  font-family: inherit;
+  outline: none;
+}
+
+.register-container input:focus {
+  border-color: #e51b35;
+}
+
+.register-password {
+  display: flex;
+  align-items: center;
+  border: 1px solid #681321;
+}
+
+.register-password input {
+  border: none;
+  min-width: 0;
+}
+
+.register-password button {
+  background: transparent;
+  border: none;
+  color: #e51b35;
+  padding: 0 12px;
+  cursor: pointer;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.register-button {
+  margin-top: 15px;
+  padding: 16px;
+  background: #681321;
+  border: 1px solid #e51b35;
+  color: white;
+  font-family: inherit;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.register-button:hover {
+  background: #e51b35;
+}
+
+.register-login {
+  text-align: center;
+  color: #a88c8c;
+  margin-top: 25px;
+}
+
+.register-login a {
+  color: #e51b35;
+  text-decoration: none;
+}
+
+@media (max-width: 800px) {
+  .register-page {
+    width: 95%;
+  }
+
+  .register-image {
+    display: none;
+  }
+
+  .register-container {
+    padding: 25px;
+  }
+}

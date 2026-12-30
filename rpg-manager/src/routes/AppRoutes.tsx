@@ -6,7 +6,9 @@ import Login from "../pages/Login/Login";
 import Character from "../pages/Character/Character";
 import Campaign from "../pages/Campaign/Campaign";
 import TextEditor from "../pages/TextEditor/TextEditor";
-
+import CharacterCreate from "../pages/CharacterCreate/CharacterCreate"
+import CampaignCreate from "../pages/CampaignCreate/CampaignCreate";
+import Register from "../pages/Register/Register";
 
 function AppRoutes() {
   return (
@@ -18,6 +20,9 @@ function AppRoutes() {
      <Route path="/characters/:id" element={<Character/>} />
      <Route path="/campaigns/:id" element={<Campaign />} />
      <Route path="/texteditor" element={<TextEditor />} />
+     <Route path="/characters/create" element={<CharacterCreate />} />
+     <Route path="/campaigns/create" element={<CampaignCreate />} />
+     <Route path="/register" element={<Register />} />
     </Routes>
   );
 }

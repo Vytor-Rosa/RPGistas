@@ -2,8 +2,12 @@
 import { Link } from "react-router-dom";
 import "./Campaigns.css";
 import campaigns from "./CampaingsCode";
+import { useNavigate } from "react-router-dom";
 
 function Campaigns() {
+
+  const navigate = useNavigate();
+
   return (
     <main className="campaigns-page">
 
@@ -14,7 +18,7 @@ function Campaigns() {
           <p>Suas aventuras começam aqui.</p>
         </div>
 
-        <button className="create-campaign">
+        <button onClick={() => navigate("/campaigns/create")} className="create-campaign">
           + NOVA CAMPANHA
         </button>
       </header>

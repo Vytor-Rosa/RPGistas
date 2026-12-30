@@ -1,0 +1,163 @@
+
+.character-create {
+  padding: 40px;
+  color: #f5eeee;
+  min-height: 100vh;
+}
+
+.create-header {
+  margin-bottom: 40px;
+}
+
+.section-label {
+  color: #e51b35;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.create-header h1 {
+  font-size: 36px;
+  margin: 10px 0;
+}
+
+.create-header p {
+  color: #a88c8c;
+}
+
+.create-section {
+  background: #20090d;
+  border: 1px solid #681321;
+  padding: 25px;
+  margin-bottom: 25px;
+}
+
+.create-section h2 {
+  margin: 0 0 20px;
+  font-size: 20px;
+}
+
+.system-selector {
+  display: flex;
+  gap: 12px;
+}
+
+.system-selector button {
+  padding: 14px 25px;
+  background: #100506;
+  color: #a88c8c;
+  border: 1px solid #681321;
+  cursor: pointer;
+  font-family: inherit;
+  transition: 0.2s;
+}
+
+.system-selector button:hover,
+.system-selector button.selected {
+  background: #681321;
+  color: #fff;
+  border-color: #e51b35;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.form-group label {
+  font-size: 13px;
+  color: #a88c8c;
+}
+
+.form-group input {
+  background: #100506;
+  border: 1px solid #681321;
+  padding: 13px;
+  color: #f5eeee;
+  font-family: inherit;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #e51b35;
+}
+
+.system-fields {
+  background: #100506;
+  border: 1px dashed #681321;
+  padding: 25px;
+  color: #a88c8c;
+}
+
+.system-fields h3 {
+  color: #e51b35;
+}
+
+.create-submit {
+  padding: 15px 28px;
+  background: #681321;
+  color: white;
+  border: 1px solid #e51b35;
+  cursor: pointer;
+  font-family: inherit;
+  transition: 0.2s;
+}
+
+.create-submit:hover {
+  background: #e51b35;
+}
+
+@media (max-width: 600px) {
+  .character-create {
+    padding: 24px 16px;
+  }
+
+  .system-selector {
+    flex-direction: column;
+  }
+}
+
+.system-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.system-form h2 {
+  margin-top: 20px;
+  margin-bottom: 5px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.form-grid .full-width {
+  grid-column: 1 / -1;
+}
+
+.attribute-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+}
+
+@media (max-width: 768px) {
+  .form-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .attribute-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .form-grid,
+  .attribute-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,8 +1,10 @@
 import characters from "./CharactersCode";
 import "./Characters.css"
-import { Link } from "react-router-dom"; 
+import { Link, useNavigate } from "react-router-dom"; 
 
 function Characters() {
+  const navigate = useNavigate();
+
   return (
     <main className="characters-page">
 
@@ -59,7 +61,7 @@ function Characters() {
         </div>
       </section>
 
-        <button className="create-character">
+        <button onClick={() => navigate("/characters/create")} className="create-character">
           + NOVA FICHA
         </button>
 

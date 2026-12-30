@@ -18,7 +18,7 @@ function Home() {
           <Link to="../../login">ENTRAR</Link>
         </nav>
 
-        <a href="#fichas" className="login-button">
+        <a href="/login" className="login-button">
           ENTRAR ↗
         </a>
       </header>

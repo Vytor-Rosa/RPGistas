@@ -1,0 +1,175 @@
+
+.campaign-create {
+  width: 90%;
+  max-width: 1000px;
+  margin: 50px auto;
+  color: #f5eeee;
+}
+
+.campaign-create-header {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.campaign-create-header h1 {
+  color: #e51b35;
+  margin-bottom: 10px;
+}
+
+.campaign-create-header p,
+.campaign-hint {
+  color: #a88c8c;
+}
+
+.campaign-create form {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+
+.campaign-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.campaign-section h2 {
+  color: #e51b35;
+  border-bottom: 1px solid #681321;
+  padding-bottom: 10px;
+}
+
+.campaign-section label {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: #a88c8c;
+}
+
+.campaign-section input,
+.campaign-section textarea,
+.campaign-section select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px;
+  background: #100506;
+  border: 1px solid #681321;
+  color: #f5eeee;
+  font-family: inherit;
+  outline: none;
+}
+
+.campaign-section input:focus,
+.campaign-section textarea:focus,
+.campaign-section select:focus {
+  border-color: #e51b35;
+}
+
+.campaign-section textarea {
+  resize: vertical;
+}
+
+.system-selector {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.system-selector button {
+  padding: 15px;
+  background: #20090d;
+  border: 1px solid #681321;
+  color: #a88c8c;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.system-selector button.selected {
+  background: #681321;
+  border-color: #e51b35;
+  color: #fff;
+}
+
+.invite-input {
+  display: flex;
+  gap: 12px;
+}
+
+.invite-input input {
+  flex: 1;
+  min-width: 0;
+}
+
+.invite-input button {
+  padding: 0 22px;
+  background: #681321;
+  border: 1px solid #e51b35;
+  color: #fff;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.invite-input button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.invited-players {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.invited-player {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 15px;
+  background: #20090d;
+  border: 1px solid #681321;
+  color: #f5eeee;
+}
+
+.invited-player button {
+  background: none;
+  border: none;
+  color: #e51b35;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.create-campaign-button {
+  align-self: center;
+  width: 100%;
+  max-width: 350px;
+  padding: 18px;
+  background: #e51b35;
+  border: none;
+  color: white;
+  font-family: inherit;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.create-campaign-button:hover {
+  background: #a81429;
+}
+
+@media (max-width: 600px) {
+  .campaign-create {
+    width: 95%;
+  }
+
+  .system-selector {
+    grid-template-columns: 1fr;
+  }
+
+  .invite-input {
+    flex-direction: column;
+  }
+
+  .invite-input button {
+    padding: 14px;
+  }
+}
