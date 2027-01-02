@@ -39,11 +39,7 @@ function Register() {
       return;
     }
 
-    console.log({
-      name: form.name,
-      email: form.email,
-      password: form.password,
-    });
+    handleRegister(form.name, form.email, form.password);
 
     // Cadastro será conectado ao Firebase posteriormente.
     navigate("/login");
@@ -156,6 +152,36 @@ function Register() {
       </div>
     </main>
   );
+}
+
+async function handleRegister(name: string, email: string, password: string) {
+  console.log("Registering user:", { name, email, password });
+  try {
+    const response = await fetch("http://localhost:3000/api/user", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        username: name,
+        email: email,
+        password: password,
+        emailVerified: false,
+        bio: "",
+        photoURL: ""
+      })
+    });
+
+    const data = await response.json();
+
+    if (!response.ok) {
+      throw new Error(data.message);
+    }
+
+    console.log(data);
+  } catch (error) {
+    console.error("Error creating user:", error);
+  }
 }
 
 export default Register;

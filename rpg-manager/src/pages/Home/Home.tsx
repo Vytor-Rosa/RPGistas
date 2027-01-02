@@ -18,9 +18,18 @@ function Home() {
           <Link to="../../login">ENTRAR</Link>
         </nav>
 
-        <a href="/login" className="login-button">
+        {/* <a href="/login" className="login-button">
           ENTRAR ↗
-        </a>
+        </a> */}
+
+        <div className="user-welcome">
+          {/* <div className="user-avatar">
+            <span>V</span>
+          </div> */}
+
+          <span>Bem-vindo, Vytor!</span>
+        </div>
+
       </header>
 
       <section className="hero" id="inicio">
